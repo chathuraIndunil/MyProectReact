@@ -3,12 +3,12 @@ import './App.css';
 
 function App() {
 
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <div className="App">
       <header className="App-header">
        <h1>Welcome</h1>
-       <button className='users-button'>users</button>
+       <button className='users-button' onClick={() => navigate('/Users')}>users</button>
       </header>
     </div>
   );
